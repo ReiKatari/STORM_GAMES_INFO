@@ -64,15 +64,15 @@
 
 <div>
 
-****STORM GAMES INFO** - Desktop-Aggregator fuer Spiele-Metadaten, Cover und Erfolge mit Offline-Cache und Excel-Export.**
+****STORM GAMES INFO** - Desktop-Aggregator für Spiele-Metadaten, Cover und Erfolge mit Offline-Cache und Excel-Export.**
 
-- Automatische Erfassung von Spielbeschreibungen, Covern, Screenshots, Genres und Bewertungen ueber IGDB, MobyGames und RetroAchievements.
+- Automatische Erfassung von Spielbeschreibungen, Covern, Screenshots, Genres und Bewertungen über IGDB, MobyGames und RetroAchievements.
 - Abruf von Retro-Erfolgsdaten durch direkte Integration der RetroAchievements API.
-- Lokaler Offline-Cache ueber cache_manager.py fuer schnellen Zugriff ohne erneute Netzwerkanfragen.
+- Lokaler Offline-Cache über cache_manager.py für schnellen Zugriff ohne erneute Netzwerkanfragen.
 - Export der gepflegten Spielesammlung in strukturierte Excel-Tabellen (XLSX) mit openpyxl.
-- Asynchrone Datenabfragen per aiohttp und requests in einer uebersichtlichen PyQt6-Desktop-Oberflaeche.
+- Asynchrone Datenabfragen per aiohttp und requests in einer uebersichtlichen PyQt6-Desktop-Oberfläche.
 
-Installieren Sie die Abhaengigkeiten mit `pip install -r requirements.txt`, kopieren Sie `settings.example.json` nach `settings.json` und starten Sie `run.bat` oder `python stormgamesinfo.py` (oder nutzen Sie Setup.exe / Portable.zip aus Releases).
+Installieren Sie die Abhängigkeiten mit `pip install -r requirements.txt`, kopieren Sie `settings.example.json` nach `settings.json` und starten Sie `run.bat` oder `python stormgamesinfo.py` (oder nutzen Sie Setup.exe / Portable.zip aus Releases).
 
 </div>
 
